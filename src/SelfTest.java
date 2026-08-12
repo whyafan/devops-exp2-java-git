@@ -31,6 +31,9 @@ public class SelfTest {
         check("isPrime(1) is false", !NumberUtils.isPrime(1));
         check("gcd(48, 18) == 6", NumberUtils.gcd(48, 18) == 6);
 
+        check("lcm(4, 6) == 12", NumberUtils.lcm(4, 6) == 12);
+        check("lcm(0, 5) == 0", NumberUtils.lcm(0, 5) == 0);
+
         boolean threw = false;
         try {
             NumberUtils.factorial(-1);
